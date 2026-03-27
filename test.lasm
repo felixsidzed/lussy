@@ -1,0 +1,8 @@
+function main(a, b, ...)  ; idk we need a way to mark a function as the entry function
+	const K3 = "Hello, World!" ; you may manually add constants at an arbitary index
+
+	ADD R0 R0 R1
+	LOADK R1 K3
+	LOADK R2 "k" ; automatically added to constant table
+	RETURN R0 3
+end
